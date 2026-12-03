@@ -1,3 +1,4 @@
+# Checks the public Render deployment's HTTPS /health endpoint using SERVICE_URL.
 ---
 - name: Check the public Render service
   hosts: localhost

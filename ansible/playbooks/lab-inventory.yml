@@ -1,3 +1,4 @@
+# Defines the monitoring container managed through Docker and localhost for checks run by the Ansible controller.
 all:
   children:
     monitoring:

@@ -1,3 +1,4 @@
+# Builds the Ansible controller image with the dependencies and playbooks used to configure and verify the local lab.
 FROM python:3.13-slim
 
 ENV ANSIBLE_HOST_KEY_CHECKING=False \

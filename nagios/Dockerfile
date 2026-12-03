@@ -1,3 +1,4 @@
+# Builds the local Nagios monitoring image with its web interface, Puppet, and the project monitoring module.
 FROM debian:bookworm-slim
 
 ENV DEBIAN_FRONTEND=noninteractive

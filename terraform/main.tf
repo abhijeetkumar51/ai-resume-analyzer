@@ -1,3 +1,4 @@
+# Provisions the local Docker lab: app, monitoring, Ansible controller, and the Ansible run that configures and verifies them.
 terraform {
   required_version = ">= 1.5.0"
 

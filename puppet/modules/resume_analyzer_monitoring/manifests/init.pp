@@ -1,3 +1,4 @@
+# Declares the monitoring node's desired state: install the HTTP plugin, render Nagios config, and run Nagios/Apache.
 class resume_analyzer_monitoring {
   package { 'nagios-plugins-basic':
     ensure => installed,

@@ -1,3 +1,4 @@
+# Applies Puppet and validates/restarts monitoring services, then verifies the app's local health endpoint.
 ---
 - name: Configure and validate the monitoring container
   hosts: monitoring
