@@ -1,4 +1,4 @@
-name: CI and Docker Hub publish
+name: Test my project and build Docker image
 
 on:
   push:
